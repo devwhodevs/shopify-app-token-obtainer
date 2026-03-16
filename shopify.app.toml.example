@@ -1,0 +1,16 @@
+# Learn more about configuring your app at https://shopify.dev/docs/apps/tools/cli/configuration
+
+client_id = "your_client_id"
+name = "Your App Name"
+application_url = "https://example.com"
+embedded = false
+
+[webhooks]
+api_version = "2026-01"
+
+[access_scopes]
+scopes = "read_products"
+optional_scopes = [ ]
+
+[auth]
+redirect_urls = [ ]

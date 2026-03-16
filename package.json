@@ -1,0 +1,14 @@
+{
+  "name": "shopify-app-token-obtainer",
+  "version": "1.0.0",
+  "description": "One-command Shopify offline access token via OAuth + Cloudflare tunnel",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT",
+  "packageManager": "pnpm@10.32.0",
+  "dependencies": {
+    "dotenv": "^17.3.1"
+  }
+}

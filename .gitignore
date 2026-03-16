@@ -1,0 +1,6 @@
+node_modules
+.env
+.idea
+.shopify
+.claude
+shopify.app.toml
